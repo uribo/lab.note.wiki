@@ -1,3 +1,17 @@
+## 文章を字下げ（インデント）しない
+
+```tex
+\noindent
+```
+
+## 特殊フォントを表示させる
+
+### [pifont](https://www.ctan.org/pkg/pifont)パッケージ
+
+```tex
+usepackage{pifont}
+\ding{192} % ➀
+```
 
 ## 日本語フォントを使う
 
