@@ -19,7 +19,7 @@ Hiragino Kaku Gothic Pro, YuGo-Medium...
 
 ## 表を縦向きにする
 
-`landscape`を使う。
+### `landscape`を使う。
 
 ```tex
 \begin{landscape}
@@ -28,3 +28,7 @@ Hiragino Kaku Gothic Pro, YuGo-Medium...
 \end{table}
 \end{landscape}
 ```
+
+### `rotating`を使う
+
+`xtable`パッケージでは、プリアンブルに`roatating`パッケージの指定がしてあれば`r print(floating.environment = "sidewaystable")`で横向きの表が出力される
