@@ -16,4 +16,16 @@ grid.arrange(p1, p2, ncol = 1) # １列で表示（２行になる）
 
 ```r
 guides(colour = guide_legend(ncol = 3)
-`
+```
+
+## 複数行からなる軸ラベル
+
+改行位置に`\n`を使用する
+
+ex) X軸に適用する
+
+```r
+ggplot(...) + 
+  geom_() + ...
+  scale_x_continuous(name = "line1\nline2")
+```
