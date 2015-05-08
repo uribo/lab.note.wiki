@@ -12,3 +12,12 @@ author:
 ```
 
 ref) https://github.com/rstudio/rmarkdown/issues/353
+
+# Template
+
+ex) `/Library/Frameworks/R.framework/Versions/3.1/Resources/library/rmarkdown/rmarkdown/templates`
+
+templateパッケージの`inst/rmarkdown/templates`内、`my.template`フォルダにつぎの２つのファイルを設置
+
+* template.yaml
+* skeleton/skeleton.Rmd
