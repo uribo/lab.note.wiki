@@ -19,5 +19,7 @@ ex) `/Library/Frameworks/R.framework/Versions/3.1/Resources/library/rmarkdown/rm
 
 templateパッケージの`inst/rmarkdown/templates`内、`my.template`フォルダにつぎの２つのファイルを設置
 
+ref) https://github.com/uribo/lab.note/tree/master/inst/rmarkdown/templates
+
 * template.yaml
 * skeleton/skeleton.Rmd
