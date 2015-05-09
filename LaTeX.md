@@ -1,4 +1,10 @@
-## 文章を字下げ（インデント）しない
+## 改行する \newline
+
+```tex
+line1 \newline line2
+```
+
+## 文章を字下げ（インデント）しない \noindent
 
 ```tex
 \noindent
