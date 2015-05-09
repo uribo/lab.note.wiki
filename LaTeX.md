@@ -4,6 +4,15 @@
 line1 \newline line2
 ```
 
+## 文字の色 text color
+
+ref) [report/skeleton/skeleton.Rmd ](https://github.com/uribo/lab.note/blob/master/inst/rmarkdown/templates/report/skeleton/skeleton.Rmd)
+
+```tex
+\definecolor{Black1}{RGB}{43,40,40}
+\definecolor{Green1}{HTML}{17CCB7}
+```
+
 ## 文章を字下げ（インデント）しない \noindent
 
 ```tex
