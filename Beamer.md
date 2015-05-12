@@ -23,3 +23,23 @@
 \setbeamercolor{block body}{bg = Blue2!10, fg = Black1}
 \setbeamerfont{footnote}{size = \tiny}
 ```
+
+## multi column
+
+use `columns`
+
+```tex
+\begin{columns}[T]
+  \begin{column}[T]{5cm}
+
+    side A
+
+  \end{column}
+  \begin{column}[T]{5cm}
+
+    side B
+
+  \end{column}
+\end{columns}
+```
+
