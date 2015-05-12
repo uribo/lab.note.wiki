@@ -13,6 +13,12 @@ ref) [report/skeleton/skeleton.Rmd ](https://github.com/uribo/lab.note/blob/mast
 \definecolor{Green1}{HTML}{17CCB7}
 ```
 
+```tex
+\textcolor{Green1}{text}
+```
+
+### `color`パッケージ 
+
 ## 文章を字下げ（インデント）しない \noindent
 
 ```tex
