@@ -28,6 +28,18 @@ author:
 
 ref) https://github.com/rstudio/rmarkdown/issues/353
 
+## Link in document
+
+```md
+# header
+
+[link](#header)
+
+## 2nd header
+
+[link](#2nd-header)
+```
+
 # Template
 
 ex) `/Library/Frameworks/R.framework/Versions/3.1/Resources/library/rmarkdown/rmarkdown/templates`
